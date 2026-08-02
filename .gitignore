@@ -1,0 +1,38 @@
+# Dependency directories
+node_modules/
+
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.so
+*.dylib
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.user
+*.vcxproj.user
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Build logs
+*.log
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
